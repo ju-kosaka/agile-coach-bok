@@ -16,6 +16,7 @@ import re
 import subprocess
 import sys
 import unicodedata
+import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -315,6 +316,15 @@ def shape(d: dict, ov: dict, public: bool) -> dict:
     }
 
 
+def favicon() -> str:
+    """src/favicon.svg をデータURIにして埋め込む（単一HTMLのまま、外のファイルを読まない）。"""
+    p = SRC / "favicon.svg"
+    if not p.exists():
+        return ""
+    svg = " ".join(p.read_text(encoding="utf-8").split())
+    return html.escape("data:image/svg+xml," + urllib.parse.quote(svg, safe=" /:=,.-"))
+
+
 def byline(site: dict) -> str:
     """誰のページかを見出しの下に出す。会社単位の資料と読まれないための行。"""
     b = site.get("byline") or {}
@@ -339,6 +349,7 @@ def render(data: dict, site: dict, public: bool) -> str:
         "TITLE": html.escape(site["title"]), "DESCRIPTION": html.escape(site["description"]),
         "EYEBROW": html.escape(site["eyebrow"]), "LEDE": html.escape(site["lede"]), "FOOTER": html.escape(site["footer"]),
         "BYLINE": byline(site),
+        "FAVICON": favicon(),
         "ROBOTS": "index,follow" if public else "noindex,nofollow",
         "STYLE": (SRC / "style.css").read_text(encoding="utf-8"),
         "SCRIPT": (SRC / "app.js").read_text(encoding="utf-8"),
