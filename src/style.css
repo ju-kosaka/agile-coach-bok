@@ -167,3 +167,11 @@ details.quotes-all[open]>summary h3::before{transform:rotate(90deg)}
 details.quotes-all>summary .hint{font-size:12px;color:var(--sub)}
 details.quotes-all[open]>summary .hint{display:none}
 details.quotes-all>summary:focus-visible{outline:2px solid #2b5fd9;outline-offset:3px;border-radius:4px}
+
+/* 作者の行（誰のページかを明示する） */
+header.top .byline{margin:-2px 0 8px;font-size:13px;opacity:.92}
+header.top .byline b{font-size:14px;letter-spacing:.04em}
+header.top .byline .links{margin-left:12px}
+header.top .byline a{color:#f3c77a;text-decoration:none;border-bottom:1px solid rgba(243,199,122,.5)}
+header.top .byline a:hover{border-bottom-color:#f3c77a}
+@media print{header.top .byline a{color:#000}}

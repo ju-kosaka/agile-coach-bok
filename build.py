@@ -306,13 +306,29 @@ def shape(d: dict, ov: dict, public: bool) -> dict:
     s = d["site"]
     return {
         "meta": {"edition": f"{s['edition']}（{'公開版' if public else '手元版：社内の案件名と置き場所を含む。共有しない'}）", "states": STATES},
-        "profile": pick(d["profile"], ["role_line", "stance", "stance_by", "stance_q", "summary", "roles"]),
+        "profile": pick(d["profile"], ["name", "role_line", "stance", "stance_by", "stance_q", "summary", "roles"]),
         "quotes": quotes, "mvv": mvv, "layers": layers, "offerings": offerings,
         "assets": assets, "refs": refs, "stats": stats,
         "howto": s["howto"], "layers_note": s["layers_note"], "offerings_note": s["offerings_note"],
         "assets_note": s["assets_note"], "refs_note": s["refs_note"],
         **({} if public else {"timeline": timeline, "timeline_note": s["timeline_note"]}),
     }
+
+
+def byline(site: dict) -> str:
+    """誰のページかを見出しの下に出す。会社単位の資料と読まれないための行。"""
+    b = site.get("byline") or {}
+    if not b.get("name"):
+        err("site.byline.name が無い（誰のページかを明示する）")
+        return ""
+    links = []
+    for k in b.get("links", []):
+        if not str(k.get("href", "")).startswith("https://"):
+            err(f"site.byline のリンクは https:// で始めること: {k.get('href')}")
+            continue
+        links.append(f'<a href="{html.escape(k["href"])}" target="_blank" rel="noopener noreferrer">{html.escape(k["label"])}</a>')
+    return (f'<p class="byline">作成・文責：<b>{html.escape(b["name"])}</b>（個人）'
+            + (f'<span class="links">{" ・ ".join(links)}</span>' if links else "") + "</p>")
 
 
 def render(data: dict, site: dict, public: bool) -> str:
@@ -322,6 +338,7 @@ def render(data: dict, site: dict, public: bool) -> str:
     rep = {
         "TITLE": html.escape(site["title"]), "DESCRIPTION": html.escape(site["description"]),
         "EYEBROW": html.escape(site["eyebrow"]), "LEDE": html.escape(site["lede"]), "FOOTER": html.escape(site["footer"]),
+        "BYLINE": byline(site),
         "ROBOTS": "index,follow" if public else "noindex,nofollow",
         "STYLE": (SRC / "style.css").read_text(encoding="utf-8"),
         "SCRIPT": (SRC / "app.js").read_text(encoding="utf-8"),

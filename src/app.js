@@ -105,7 +105,7 @@
   /* ---------- 概要 ---------- */
   function renderHome() {
     var p = B.profile;
-    var h = '<div class="hero"><div class="meta">' + esc(p.role_line) + "</div>" +
+    var h = '<div class="hero"><div class="meta">' + (p.name ? "<b>" + esc(p.name) + "</b>　" : "") + esc(p.role_line) + "</div>" +
       '<div class="stance">' + esc(p.stance) + " " +
       (p.stance_by === "own" ? "" : '<span class="tag-claude" title="この見出しは Claude が本人の言葉から仮に付けたもの">仮の見出し（Claude）</span>') + "</div>" +
       (p.stance_q ? quoteBlock(p.stance_q) : "") +
