@@ -1,0 +1,205 @@
+[
+  {
+    "id": "q01",
+    "text": "ビジネスワードとしての延命ではなく、未来に価値を創り出す担い手",
+    "grade": "口述",
+    "source_label": "Agile Japan の意義についての口述・1回目",
+    "date": "2026-10-30",
+    "context": "Agile Japan の意義について"
+  },
+  {
+    "id": "q02",
+    "text": "アジャイルがない状態には戻れない体や脳みそになってしまっている",
+    "grade": "口述",
+    "source_label": "Agile Japan の意義についての口述・6回目",
+    "date": "2026-10-30",
+    "context": "Agile Japan の意義について"
+  },
+  {
+    "id": "q03",
+    "text": "単なるフレームワークや開発手法ではなく、在り方として常にあり続ける",
+    "grade": "口述",
+    "source_label": "Agile Japan の意義についての口述・6回目",
+    "date": "2026-10-30",
+    "context": "Agile Japan の意義について"
+  },
+  {
+    "id": "q04",
+    "text": "影響を与え合うようなそんなものがアジャイルだと思っている",
+    "grade": "口述",
+    "source_label": "Agile Japan の意義についての口述・6回目",
+    "date": "2026-10-30",
+    "context": "Agile Japan の意義について"
+  },
+  {
+    "id": "q05",
+    "text": "変化に適応することに練習し続けるアジャイルな姿勢",
+    "grade": "口述",
+    "source_label": "Agile Japan の意義についての口述・4回目",
+    "date": "2026-10-30",
+    "context": "Agile Japan の意義について"
+  },
+  {
+    "id": "q06",
+    "text": "カンファレンスに来て人生が転がるのは全員であって欲しい",
+    "grade": "口述",
+    "source_label": "Agile Japan の意義についての口述・9回目",
+    "date": "2026-10-30",
+    "context": "Agile Japan の参加者への願いとして"
+  },
+  {
+    "id": "q07",
+    "text": "目の前の手の届く範囲から変化を起こして欲しい",
+    "grade": "口述",
+    "source_label": "Agile Japan の意義についての口述・9回目",
+    "date": "2026-10-30",
+    "context": "Agile Japan の参加者への願いとして"
+  },
+  {
+    "id": "q08",
+    "text": "組織の悲鳴が集まってくるんだよね",
+    "grade": "伝聞",
+    "source_label": "会話での一言（Claudeが記録したもの）",
+    "date": "2026-08-01"
+  },
+  {
+    "id": "q09",
+    "text": "アジャイルで大切にされてきた要素はAI時代のビジネスパーソンには必須要素だらけ",
+    "grade": "会話",
+    "source_label": "カオスマップ着手時の会話（在り方の棚卸しメモに採録）",
+    "date": "2026-09-15"
+  },
+  {
+    "id": "q11",
+    "text": "物事を考えるときの入り口そのものになっていました",
+    "grade": "記事",
+    "source_label": "note「私がアジャイルにこだわり続けている理由」",
+    "date": "2026-09-24",
+    "url": "https://note.com/project_j_k/n/nc2544edd7515"
+  },
+  {
+    "id": "q12",
+    "text": "今この瞬間で最善の意思決定を行ってきた積み重ねは、今に繋がっていると感じています",
+    "grade": "記事",
+    "source_label": "note「私がアジャイルにこだわり続けている理由」",
+    "date": "2026-09-24",
+    "url": "https://note.com/project_j_k/n/nc2544edd7515"
+  },
+  {
+    "id": "q13",
+    "text": "確かめてから断言するという規律。",
+    "grade": "記事",
+    "source_label": "note「私がアジャイルにこだわり続けている理由」",
+    "date": "2026-09-24",
+    "url": "https://note.com/project_j_k/n/nc2544edd7515"
+  },
+  {
+    "id": "q15",
+    "text": "アジャイルだけが全てではありません。",
+    "grade": "記事",
+    "source_label": "note「私がアジャイルにこだわり続けている理由」",
+    "date": "2026-09-24",
+    "url": "https://note.com/project_j_k/n/nc2544edd7515"
+  },
+  {
+    "id": "q17",
+    "text": "生まれた余白を、何に使うか",
+    "grade": "記事",
+    "source_label": "note「人事図書館とAIを通じて日本の現場にチカラを」",
+    "date": "2026-05-06",
+    "url": "https://note.com/project_j_k/n/n54761272f563"
+  },
+  {
+    "id": "q19",
+    "text": "作ったものは、たぶんリリースした瞬間がいちばん間違っている",
+    "grade": "記事",
+    "source_label": "note「とある新規開店に、予約アプリでプレオープンから伴走したお話」",
+    "date": "2026-08-09",
+    "url": "https://note.com/project_j_k/n/nc437de372c38"
+  },
+  {
+    "id": "q21",
+    "text": "答えを持っていなくていいのです。一緒に語り合いましょう",
+    "grade": "記事",
+    "source_label": "note「Agile Japan 2026のテーマに込めた想い -加速する世界と問い直す原点-」",
+    "date": "2026-07-01",
+    "url": "https://note.com/project_j_k/n/n609c5c8a7e9d",
+    "context": "Agile Japan 2026 の来場者への呼びかけとして"
+  },
+  {
+    "id": "q22",
+    "text": "アジャイルが日本と社会をよくすることに直結している",
+    "grade": "記事",
+    "source_label": "note「Agile Japan 2026のテーマに込めた想い -加速する世界と問い直す原点-」",
+    "date": "2026-07-01",
+    "url": "https://note.com/project_j_k/n/n609c5c8a7e9d",
+    "context": "Agile Japan 2026 のテーマについて"
+  },
+  {
+    "id": "q23",
+    "text": "放り込むかどうかではなく、どう放り込むか",
+    "grade": "記事",
+    "source_label": "note「良かれと思ったその一言、チームの足を引っ張っていませんか？」",
+    "date": "2026-12-14",
+    "url": "https://note.com/project_j_k/n/n8a84ebe3c2ad"
+  },
+  {
+    "id": "q24",
+    "text": "チームで責任を持つってどういうことなんでしょうね。私が・誰かが責任を取ろう、ではない。",
+    "grade": "記事",
+    "source_label": "note「良かれと思ったその一言、チームの足を引っ張っていませんか？」",
+    "date": "2026-12-14",
+    "url": "https://note.com/project_j_k/n/n8a84ebe3c2ad",
+    "context": "スクラムマスターの発言と責任の話として"
+  },
+  {
+    "id": "q25",
+    "text": "間に立たずに、下から支えること。",
+    "grade": "記事",
+    "source_label": "note「私のファシリテーションは、お師匠様のパクリだった。」",
+    "date": "2026-12-17",
+    "url": "https://note.com/project_j_k/n/nf95290fceacd",
+    "attribution": "お師匠様のやっとむ（安井力）さんに教わった言葉として、本人が記事で紹介"
+  },
+  {
+    "id": "q26",
+    "text": "私がやったのは、教わったことを次の人に渡しただけです",
+    "grade": "記事",
+    "source_label": "note「私のファシリテーションは、お師匠様のパクリだった。」",
+    "date": "2026-12-17",
+    "url": "https://note.com/project_j_k/n/nf95290fceacd"
+  },
+  {
+    "id": "q27",
+    "text": "ズレてていいし、ズレてるからこそ対話が生まれる。",
+    "grade": "記事",
+    "source_label": "note「新しいチームで「見積もりの感覚違う・・・」と思ったら読むブログです」",
+    "date": "2026-04-09",
+    "url": "https://note.com/project_j_k/n/n6cb5be01dcbc",
+    "context": "新しいチームの見積りで、新人とベテランの数字が割れる話として"
+  },
+  {
+    "id": "q28",
+    "text": "Agile Japanのおかげで、私はアジャイルが好きになったのです",
+    "grade": "記事",
+    "source_label": "note「私がAgile Japanの実行委員を続ける理由」",
+    "date": "2026-10-30",
+    "url": "https://note.com/project_j_k/n/n0c9377b5087d"
+  },
+  {
+    "id": "q29",
+    "text": "たどり着く道はいくらでもあって、私はたまたまアジャイルという入り口から入っただけです。",
+    "grade": "記事",
+    "source_label": "note「私がアジャイルにこだわり続けている理由」",
+    "date": "2026-09-24",
+    "url": "https://note.com/project_j_k/n/nc2544edd7515"
+  },
+  {
+    "id": "q30",
+    "text": "分からないことを分からないと言う勇気。",
+    "grade": "記事",
+    "source_label": "note「私がアジャイルにこだわり続けている理由」",
+    "date": "2026-09-24",
+    "url": "https://note.com/project_j_k/n/nc2544edd7515"
+  }
+]

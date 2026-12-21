@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<meta name="robots" content="{{ROBOTS}}">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<style>
+{{STYLE}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="eyebrow">{{EYEBROW}}</div>
+    <h1>{{TITLE}}</h1>
+    <p class="lede">{{LEDE}}</p>
+    <nav class="tabs" aria-label="画面の切り替え">
+      <button data-view="mvv">ミッション・ビジョン・バリュー</button>
+      <button data-view="offerings">指導メニュー</button>
+      <button data-view="layers">知識体系</button>
+      <button data-view="assets">資産カタログ</button>
+      <button data-view="refs">参照する知識</button>
+      <!--internal--><button data-view="timeline">2026年の歩み</button><!--/internal-->
+      <button data-view="home">概要</button>
+    </nav>
+  </div>
+</header>
+<div class="toolbar">
+  <div class="wrap">
+    <input id="q" type="search" placeholder="キーワードで絞り込む（例：ふりかえり、PO、AI、スクラムガイド）" aria-label="キーワードで絞り込む">
+    <span class="hint" id="qhint">いま開いている画面の中を絞り込む</span>
+  </div>
+</div>
+<main>
+  <div class="wrap">
+    <section class="view active" id="v-mvv" aria-label="ミッション・ビジョン・バリュー"></section>
+    <section class="view" id="v-offerings" hidden aria-label="指導メニュー"></section>
+    <section class="view" id="v-layers" hidden aria-label="知識体系"></section>
+    <section class="view" id="v-assets" hidden aria-label="資産カタログ"></section>
+    <section class="view" id="v-refs" hidden aria-label="参照する知識"></section>
+    <section class="view" id="v-home" hidden aria-label="概要"></section>
+    <!--internal--><section class="view" id="v-timeline" hidden aria-label="2026年の歩み"></section><!--/internal-->
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <div id="edition"></div>
+    <div>{{FOOTER}}</div>
+  </div>
+</footer>
+<dialog id="detail" aria-labelledby="detail-title">
+  <div class="dhead"><h3 id="detail-title"></h3><button class="close" type="button">閉じる</button></div>
+  <div class="dbody" id="detail-body"></div>
+</dialog>
+<script>
+window.BOK = {{DATA}};
+</script>
+<script>
+{{SCRIPT}}
+</script>
+</body>
+</html>

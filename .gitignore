@@ -1,0 +1,6 @@
+# 手元専用（社内の案件名・置き場所・漏れ検査の語を含む）
+internal/
+data/local/
+*.local.md
+__pycache__/
+.DS_Store
